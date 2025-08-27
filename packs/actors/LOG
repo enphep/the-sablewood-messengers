@@ -1,0 +1,18 @@
+2025/08/26-20:38:29.325 568c Recovering log #7
+2025/08/26-20:38:29.325 568c Level-0 table #9: started
+2025/08/26-20:38:29.329 568c Level-0 table #9: 13645 bytes OK
+2025/08/26-20:38:29.336 568c Delete type=0 #7
+2025/08/26-20:38:29.336 568c Delete type=3 #6
+2025/08/26-20:38:29.504 560c Moved #9 to level-1 13645 bytes OK: files[ 0 1 1 0 0 0 0 ]
+2025/08/26-20:54:54.629 560c Level-0 table #12: started
+2025/08/26-20:54:54.629 560c Level-0 table #12: 0 bytes OK
+2025/08/26-20:54:54.631 560c Delete type=0 #10
+2025/08/26-20:54:54.643 560c Manual compaction at level-0 from '!actors!598CaYBQeOr5PgtX' @ 72057594037927935 : 1 .. '!folders!wc7ezLdEA6RtCXfA' @ 0 : 0; will stop at (end)
+2025/08/26-20:54:54.650 560c Manual compaction at level-1 from '!actors!598CaYBQeOr5PgtX' @ 72057594037927935 : 1 .. '!folders!wc7ezLdEA6RtCXfA' @ 0 : 0; will stop at '!folders!jXzwPazKwqVL8Oft' @ 169 : 1
+2025/08/26-20:54:54.650 560c Compacting 1@1 + 1@2 files
+2025/08/26-20:54:54.655 560c Generated table #13@1: 164 keys, 107588 bytes
+2025/08/26-20:54:54.655 560c Compacted 1@1 + 1@2 files => 107588 bytes
+2025/08/26-20:54:54.657 560c compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/08/26-20:54:54.657 560c Delete type=2 #5
+2025/08/26-20:54:54.657 560c Delete type=2 #9
+2025/08/26-20:54:54.662 560c Manual compaction at level-1 from '!folders!jXzwPazKwqVL8Oft' @ 169 : 1 .. '!folders!wc7ezLdEA6RtCXfA' @ 0 : 0; will stop at (end)
